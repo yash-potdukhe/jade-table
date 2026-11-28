@@ -55,8 +55,10 @@ Despite its name, `dist/` contains the editable app source. There’s no generat
 
 ## Hosting
 
-The app can run on a static host that serves `dist/`.
+The public game is hosted on [GitHub Pages](https://yash-potdukhe.github.io/jade-table/). The `Deploy GitHub Pages` workflow runs source checks and tests, uploads only `dist/`, and publishes after a push or PR merge to `main`. PR branches are not published. You can also rerun deployment from the workflow’s **Run workflow** button.
 
-The existing private deployment is on [ChatGPT Sites](https://jade-table-mahjong-learn.yashpotdukhe.chatgpt.site). Publishing there is a separate step: merging a PR does not update that deployment. GitHub Pages is not configured in this repository.
+The app can run on any static host that serves `dist/`.
+
+The existing private deployment is on [ChatGPT Sites](https://jade-table-mahjong-learn.yashpotdukhe.chatgpt.site). Publishing there is a separate step: merging a PR does not update that deployment.
 
 `.openai/hosting.json` identifies the existing Sites project and its static directory. Preserve it when updating that deployment; it contains no credentials.

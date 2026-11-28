@@ -11,6 +11,10 @@ Jade Table is a mahjong learning game for people who have never played before. S
 - **Get help with discards** — ask for a suggestion and an explanation.
 - **Learn the tiles** — use the tile guide and short lessons while you practice.
 
+## Play online
+
+The game is hosted on [GitHub Pages](https://yash-potdukhe.github.io/jade-table/). Updates publish automatically after changes reach `main` and the deployment checks pass.
+
 ## Getting started
 
 You’ll need [Node.js](https://nodejs.org/) 22 or newer.
